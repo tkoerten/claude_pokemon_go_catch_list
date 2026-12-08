@@ -1,15 +1,23 @@
 [
   {
-    "label": "December 4 at 10:00 a.m. to December 7 at 8:00 p.m. local time",
-    "start": "2026-12-01T10:00:00.000",
-    "end": "2026-12-07T20:00:00.000",
+    "label": "Pokémon Champions Celebration Event 2026",
+    "start": "2026-12-08T10:00:00.000",
+    "end": "2026-12-14T20:00:00.000",
     "pokemon": [
-      "Hoppip",
-      "Lotad",
-      "Shroomish",
-      "Cherubi",
-      "Alolan Exeggutor"
+      "Charmander",
+      "Porygon",
+      "Mudkip",
+      "Bagon",
+      "Starly",
+      "Cottonee",
+      "Wimpod",
+      "Grookey",
+      "Flamigo",
+      "Grumpig",
+      "Flygon",
+      "Absol",
+      "Gible"
     ],
-    "event": "tropical-paradise-2026"
+    "event": "pokemon-champions-celebration-event-2026"
   }
 ]
