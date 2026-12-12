@@ -19,5 +19,14 @@
       "Gible"
     ],
     "event": "pokemon-champions-celebration-event-2026"
+  },
+  {
+    "label": "Minior Showers: Geminids 2026",
+    "start": "2026-12-11T17:00:00.000",
+    "end": "2026-12-16T23:59:00.000",
+    "pokemon": [
+      "Minior (Meteor Form)"
+    ],
+    "event": "minior-showers-geminids-2026"
   }
 ]
