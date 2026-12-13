@@ -1,5 +1,27 @@
 [
   {
+    "label": "December Community Day 2026",
+    "start": "2026-12-12T14:00:00.000",
+    "end": "2026-12-13T17:00:00.000",
+    "pokemon": [
+      "Vulpix",
+      "Alolan Vulpix",
+      "Grookey",
+      "Scorbunny",
+      "Lechonk",
+      "Tinkatink",
+      "Piplup",
+      "Zorua",
+      "Pawniard",
+      "Sobble",
+      "Nickit",
+      "Frigibax",
+      "Gible",
+      "Deino"
+    ],
+    "event": "december-communityday2026"
+  },
+  {
     "label": "Pokémon Champions Celebration Event 2026",
     "start": "2026-12-08T10:00:00.000",
     "end": "2026-12-14T20:00:00.000",
