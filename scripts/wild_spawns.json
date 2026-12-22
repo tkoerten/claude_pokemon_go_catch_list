@@ -1,11 +1,19 @@
 [
   {
-    "label": "Minior Showers: Geminids 2026",
-    "start": "2026-12-11T17:00:00.000",
-    "end": "2026-12-16T23:59:00.000",
+    "label": "Winter Holiday 2026",
+    "start": "2026-12-22T10:00:00.000",
+    "end": "2026-12-28T20:00:00.000",
     "pokemon": [
-      "Minior (Meteor Form)"
+      "Holiday Delibird",
+      "Snorunt",
+      "Snover",
+      "Galarian Darumaka",
+      "Vanillite",
+      "Cryogonal",
+      "Bergmite",
+      "Winter Attire Tangela",
+      "Winter Attire Paldean Wooper"
     ],
-    "event": "minior-showers-geminids-2026"
+    "event": "winter-holiday-2026"
   }
 ]
