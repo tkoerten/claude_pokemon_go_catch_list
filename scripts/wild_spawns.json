@@ -1,19 +1,11 @@
 [
   {
-    "label": "Winter Holiday 2026",
-    "start": "2026-12-22T10:00:00.000",
-    "end": "2026-12-28T20:00:00.000",
+    "label": "Treecko Community Day Classic",
+    "start": "2027-01-02T14:00:00.000",
+    "end": "2027-01-02T17:00:00.000",
     "pokemon": [
-      "Holiday Delibird",
-      "Snorunt",
-      "Snover",
-      "Galarian Darumaka",
-      "Vanillite",
-      "Cryogonal",
-      "Bergmite",
-      "Winter Attire Tangela",
-      "Winter Attire Paldean Wooper"
+      "Treecko"
     ],
-    "event": "winter-holiday-2026"
+    "event": "january-communitydayclassic2027"
   }
 ]
